@@ -42,3 +42,20 @@ Bu haftanın detaylı yönergesi ve görev föyüne aşağıdaki dosyadan ulaşa
   dotnet build Hafta09/Lab_Sekiller/Lab_Sekiller.csproj
   dotnet run --project Hafta09/Lab_Sekiller
   ```
+
+---
+
+### 2. `Odev_SekillerCevre/` (Gelecek Haftaya Hazırlık Ödevi)
+* **Açıklama:** Föydeki Bölüm 8 şartlarına uygun olarak `Sekil` özet sınıfına `abstract double Cevre()` metodunun eklenmesi, tüm türetilmiş sınıflarda (`Daire`, `Dikdortgen`, `Ucgen`) `override` edilmesi ve kümülatif çevre/alan hesaplamaları.
+* **Sınıflar & İşlevler:**
+  - `Sekil`: `public abstract double Cevre();` sözleşmesi ve güncellenmiş `Bilgi()` metodu.
+  - `Daire`: Çevre formülü $2 \cdot \pi \cdot r$.
+  - `Dikdortgen`: Çevre formülü $2 \cdot (En + Boy)$.
+  - `Ucgen`: Üç kenar toplamı ($KenarA + KenarB + KenarC$) çevresi ve Heron formülüyle alan hesabı.
+  - `Program`: Çok biçimli çevre/alan testleri, `ToplamAlanHesapla` ve `ToplamCevreHesapla` metotları, gelecek hafta hazırlık notu.
+* **Derleme ve Çalıştırma:**
+  ```bash
+  dotnet build Hafta09/Odev_SekillerCevre/Odev_SekillerCevre.csproj
+  dotnet run --project Hafta09/Odev_SekillerCevre
+  ```
+

@@ -112,8 +112,16 @@ NTP/
 └── Hafta09/                      # 9. Hafta: Kalıtım, Sanal/Özet Metotlar ve Arayüzler
     ├── README.md                 # Hafta 9 özel dökümantasyonu
     ├── Hafta9_Ogrenci_Foyu.pdf   # Laboratuvar görev föyü
-    └── Lab_Sekiller/             # Laboratuvar teslim projesi (Şekil Hiyerarşisi & Çok Biçimlilik)
-        ├── Lab_Sekiller.csproj
+    ├── Lab_Sekiller/             # Laboratuvar teslim projesi (Şekil Hiyerarşisi & Çok Biçimlilik)
+    │   ├── Lab_Sekiller.csproj
+    │   ├── ICizilebilir.cs
+    │   ├── Sekil.cs
+    │   ├── Daire.cs
+    │   ├── Dikdortgen.cs
+    │   ├── Ucgen.cs
+    │   └── Program.cs
+    └── Odev_SekillerCevre/       # Gelecek haftaya hazırlık ödevi (Şekiller Çevre Metodu)
+        ├── Odev_SekillerCevre.csproj
         ├── ICizilebilir.cs
         ├── Sekil.cs
         ├── Daire.cs
@@ -136,7 +144,7 @@ NTP/
 | **06** | Operatör Aşırı Yükleme (`+`, `*`, `==`, `!=`), İndeksleyiciler (`this[int]`), Yapılar (`struct`) ve `enum` Sabitleri | [`Hafta06/`](Hafta06/)<br>• `Lab_Kesirler`<br>• `Odev_KesirGelismis` |  Tamamlandı |
 | **07** | İsim Alanları (`namespace`), Takma İsimler (`using alias`), Sınıf Kütüphanesi (`.dll`) ve İç İçe İsim Alanları | [`Hafta07/`](Hafta07/)<br>• `Lab_IsimAlanlariVeKutuphane`<br>• `Odev_MatematikKutuphane` |  Tamamlandı |
 | **08** | `System` İsim Alanı: `String` İşlemleri, Biçimlendirme (`N`/`P`/`C`, Hizalama) ve Düzenli İfadeler (`Regex`) | [`Hafta08/`](Hafta08/)<br>• `Lab_MetinIsleme`<br>• `Odev_MetinIstatistigi` |  Tamamlandı |
-| **09** | Kalıtım (`Inheritance`), Sanal/Özet Metotlar (`virtual`/`override`, `abstract`), Arayüzler (`interface`) | [`Hafta09/`](Hafta09/)<br>• `Lab_Sekiller` |  Lab Tamamlandı |
+| **09** | Kalıtım (`Inheritance`), Sanal/Özet Metotlar (`virtual`/`override`, `abstract`), Arayüzler (`interface`) | [`Hafta09/`](Hafta09/)<br>• `Lab_Sekiller`<br>• `Odev_SekillerCevre` |  Tamamlandı |
 | **10+** | İstisnai Durumlar (`Exception`), Temsilciler (`Delegate`), Olaylar (`Event`) | `Hafta10+/` | ⏳ Planlanan |
 
 ---
@@ -195,6 +203,7 @@ dotnet --version
 * **Hafta 9:**
   ```bash
   dotnet build Hafta09/Lab_Sekiller/Lab_Sekiller.csproj
+  dotnet build Hafta09/Odev_SekillerCevre/Odev_SekillerCevre.csproj
   ```
 
 ### 3. Projeleri Çalıştırma (Run)
@@ -241,6 +250,7 @@ dotnet --version
 * **Hafta 9:**
   ```bash
   dotnet run --project Hafta09/Lab_Sekiller
+  dotnet run --project Hafta09/Odev_SekillerCevre
   ```
 
 ---
