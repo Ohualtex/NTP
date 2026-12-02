@@ -36,3 +36,18 @@ Bu haftanın detaylı yönergesi ve görev föyüne aşağıdaki dosyadan ulaşa
   dotnet build Hafta10/Lab_Depo/Lab_Depo.csproj
   dotnet run --project Hafta10/Lab_Depo
   ```
+
+---
+
+### 2. `Odev_DepoKisiti/` (Gelecek Haftaya Hazırlık Ödevi)
+* **Açıklama:** Föydeki Bölüm 8 şartlarına uygun olarak `Depo<T>` sınıfına `where T : class` şablon kısıtı ve `Listele()` metodunun eklenmesi; kısıt nedeniyle değer tiplerinin (`int`) derleme zamanında (`CS0452`) reddedilip yalnızca referans/sınıf türlerinin (`string`, `Kitap`) kabul edildiğinin gözlemlenmesi.
+* **Sınıflar & İşlevler:**
+  - `Depo<T> where T : class`: Yalnızca referans tiplerini kabul eden şablon depo sınıfı, `null` korumalı `Ekle(T)`, `Getir(int)`, `Sil(int)` ve `Listele()`.
+  - `Kitap`: Özel sınıf türü üzerinden `Depo<Kitap>` kullanımını göstermek için oluşturulan model sınıfı.
+  - `IndeksDisiHatasi`: Özel `Exception` alt sınıfı.
+* **Derleme ve Çalıştırma:**
+  ```bash
+  dotnet build Hafta10/Odev_DepoKisiti/Odev_DepoKisiti.csproj
+  dotnet run --project Hafta10/Odev_DepoKisiti
+  ```
+

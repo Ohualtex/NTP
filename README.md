@@ -131,9 +131,15 @@ NTP/
 └── Hafta10/                      # 10. Hafta: İstisnalar, Temsilciler/Olaylar ve Şablon Tipler
     ├── README.md                 # Hafta 10 özel dökümantasyonu
     ├── Hafta10_Ogrenci_Foyu.pdf  # Laboratuvar görev föyü
-    └── Lab_Depo/                 # Laboratuvar teslim projesi (Genel Amaçlı Depo<T>)
-        ├── Lab_Depo.csproj
+    ├── Lab_Depo/                 # Laboratuvar teslim projesi (Genel Amaçlı Depo<T>)
+    │   ├── Lab_Depo.csproj
+    │   ├── IndeksDisiHatasi.cs
+    │   ├── Depo.cs
+    │   └── Program.cs
+    └── Odev_DepoKisiti/          # Gelecek haftaya hazırlık ödevi (where T : class Kısıtı & Listele)
+        ├── Odev_DepoKisiti.csproj
         ├── IndeksDisiHatasi.cs
+        ├── Kitap.cs
         ├── Depo.cs
         └── Program.cs
 ```
@@ -153,7 +159,7 @@ NTP/
 | **07** | İsim Alanları (`namespace`), Takma İsimler (`using alias`), Sınıf Kütüphanesi (`.dll`) ve İç İçe İsim Alanları | [`Hafta07/`](Hafta07/)<br>• `Lab_IsimAlanlariVeKutuphane`<br>• `Odev_MatematikKutuphane` |  Tamamlandı |
 | **08** | `System` İsim Alanı: `String` İşlemleri, Biçimlendirme (`N`/`P`/`C`, Hizalama) ve Düzenli İfadeler (`Regex`) | [`Hafta08/`](Hafta08/)<br>• `Lab_MetinIsleme`<br>• `Odev_MetinIstatistigi` |  Tamamlandı |
 | **09** | Kalıtım (`Inheritance`), Sanal/Özet Metotlar (`virtual`/`override`, `abstract`), Arayüzler (`interface`) | [`Hafta09/`](Hafta09/)<br>• `Lab_Sekiller`<br>• `Odev_SekillerCevre` |  Tamamlandı |
-| **10** | İstisnalar (`try`/`catch`/`finally`, Özel `Exception`), Temsilciler (`delegate`/`event`) ve Şablon Tipler (`<T>`) | [`Hafta10/`](Hafta10/)<br>• `Lab_Depo` |  Lab Tamamlandı |
+| **10** | İstisnalar (`try`/`catch`/`finally`, Özel `Exception`), Temsilciler (`delegate`/`event`) ve Şablon Tipler (`<T>`) | [`Hafta10/`](Hafta10/)<br>• `Lab_Depo`<br>• `Odev_DepoKisiti` |  Tamamlandı |
 | **11+** | Koleksiyonlar (`List`, `Dictionary`, `Queue`, `Stack`) ve Veri Yapıları | `Hafta11+/` | ⏳ Planlanan |
 
 ---
@@ -217,6 +223,7 @@ dotnet --version
 * **Hafta 10:**
   ```bash
   dotnet build Hafta10/Lab_Depo/Lab_Depo.csproj
+  dotnet build Hafta10/Odev_DepoKisiti/Odev_DepoKisiti.csproj
   ```
 
 ### 3. Projeleri Çalıştırma (Run)
@@ -268,6 +275,7 @@ dotnet --version
 * **Hafta 10:**
   ```bash
   dotnet run --project Hafta10/Lab_Depo
+  dotnet run --project Hafta10/Odev_DepoKisiti
   ```
 
 ---
