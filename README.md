@@ -142,6 +142,16 @@ NTP/
         ├── Kitap.cs
         ├── Depo.cs
         └── Program.cs
+└── Hafta11/                      # 11. Hafta: Dosya İşlemleri (I/O), Önişlemci ve Göstericiler
+    ├── README.md                 # Hafta 11 özel dökümantasyonu
+    ├── Hafta11_Ogrenci_Foyu.pdf  # Laboratuvar görev föyü
+    ├── Lab_Dosya/                # Laboratuvar teslim projesi (Günlük I/O, #if & unsafe)
+    │   ├── Lab_Dosya.csproj
+    │   └── Program.cs
+    └── Odev_GunlukMenu/          # Gelecek haftaya hazırlık ödevi (Menü Tabanlı Günlük)
+        ├── Odev_GunlukMenu.csproj
+        ├── GunlukYoneticisi.cs
+        └── Program.cs
 ```
 
 ---
@@ -160,7 +170,8 @@ NTP/
 | **08** | `System` İsim Alanı: `String` İşlemleri, Biçimlendirme (`N`/`P`/`C`, Hizalama) ve Düzenli İfadeler (`Regex`) | [`Hafta08/`](Hafta08/)<br>• `Lab_MetinIsleme`<br>• `Odev_MetinIstatistigi` |  Tamamlandı |
 | **09** | Kalıtım (`Inheritance`), Sanal/Özet Metotlar (`virtual`/`override`, `abstract`), Arayüzler (`interface`) | [`Hafta09/`](Hafta09/)<br>• `Lab_Sekiller`<br>• `Odev_SekillerCevre` |  Tamamlandı |
 | **10** | İstisnalar (`try`/`catch`/`finally`, Özel `Exception`), Temsilciler (`delegate`/`event`) ve Şablon Tipler (`<T>`) | [`Hafta10/`](Hafta10/)<br>• `Lab_Depo`<br>• `Odev_DepoKisiti` |  Tamamlandı |
-| **11+** | Koleksiyonlar (`List`, `Dictionary`, `Queue`, `Stack`) ve Veri Yapıları | `Hafta11+/` | ⏳ Planlanan |
+| **11** | Dosya İşlemleri (`System.IO`), Önişlemci (`#define`/`#if`) ve Göstericiler (`unsafe`) | [`Hafta11/`](Hafta11/)<br>• `Lab_Dosya`<br>• `Odev_GunlukMenu` |  Tamamlandı |
+| **12+** | Koleksiyonlar (`List`, `Dictionary`, `Queue`, `Stack`) ve Veri Yapıları | `Hafta12+/` | ⏳ Planlanan |
 
 ---
 
@@ -225,6 +236,11 @@ dotnet --version
   dotnet build Hafta10/Lab_Depo/Lab_Depo.csproj
   dotnet build Hafta10/Odev_DepoKisiti/Odev_DepoKisiti.csproj
   ```
+* **Hafta 11:**
+  ```bash
+  dotnet build Hafta11/Lab_Dosya/Lab_Dosya.csproj
+  dotnet build Hafta11/Odev_GunlukMenu/Odev_GunlukMenu.csproj
+  ```
 
 ### 3. Projeleri Çalıştırma (Run)
 * **Hafta 1:**
@@ -276,6 +292,11 @@ dotnet --version
   ```bash
   dotnet run --project Hafta10/Lab_Depo
   dotnet run --project Hafta10/Odev_DepoKisiti
+  ```
+* **Hafta 11:**
+  ```bash
+  dotnet run --project Hafta11/Lab_Dosya
+  dotnet run --project Hafta11/Odev_GunlukMenu
   ```
 
 ---
