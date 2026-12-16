@@ -155,8 +155,13 @@ NTP/
 └── Hafta12/                      # 12. Hafta: Form Uygulamaları (Windows Forms)
     ├── README.md                 # Hafta 12 özel dökümantasyonu
     ├── Hafta12_Ogrenci_Foyu.pdf  # Laboratuvar görev föyü
-    └── Lab_Form/                 # Laboratuvar teslim projesi (Kayıt ve Toplama Formu)
-        ├── Lab_Form.csproj
+    ├── Lab_Form/                 # Laboratuvar teslim projesi (Kayıt ve Toplama Formu)
+    │   ├── Lab_Form.csproj
+    │   ├── Form1.Designer.cs
+    │   ├── Form1.cs
+    │   └── Program.cs
+    └── Odev_HesapMakinesi/       # Gelecek haftaya hazırlık ödevi (Dört İşlem WinForms Hesap Makinesi)
+        ├── Odev_HesapMakinesi.csproj
         ├── Form1.Designer.cs
         ├── Form1.cs
         └── Program.cs
@@ -179,7 +184,7 @@ NTP/
 | **09** | Kalıtım (`Inheritance`), Sanal/Özet Metotlar (`virtual`/`override`, `abstract`), Arayüzler (`interface`) | [`Hafta09/`](Hafta09/)<br>• `Lab_Sekiller`<br>• `Odev_SekillerCevre` |  Tamamlandı |
 | **10** | İstisnalar (`try`/`catch`/`finally`, Özel `Exception`), Temsilciler (`delegate`/`event`) ve Şablon Tipler (`<T>`) | [`Hafta10/`](Hafta10/)<br>• `Lab_Depo`<br>• `Odev_DepoKisiti` |  Tamamlandı |
 | **11** | Dosya İşlemleri (`System.IO`), Önişlemci (`#define`/`#if`) ve Göstericiler (`unsafe`) | [`Hafta11/`](Hafta11/)<br>• `Lab_Dosya`<br>• `Odev_GunlukMenu` |  Tamamlandı |
-| **12** | Windows Forms (`WinForms`): `Label`, `TextBox`, `Button`, `MessageBox` ve `DialogResult` | [`Hafta12/`](Hafta12/)<br>• `Lab_Form` |  Lab Tamamlandı |
+| **12** | Windows Forms (`WinForms`): `Label`, `TextBox`, `Button`, `MessageBox` ve `DialogResult` | [`Hafta12/`](Hafta12/)<br>• `Lab_Form`<br>• `Odev_HesapMakinesi` |  Tamamlandı |
 | **13+** | İleri Windows Forms Kontrolleri & Veri Bağlama | `Hafta13+/` | ⏳ Planlanan |
 
 ---
@@ -253,6 +258,7 @@ dotnet --version
 * **Hafta 12 (Windows Forms):**
   ```bash
   dotnet build Hafta12/Lab_Form/Lab_Form.csproj
+  dotnet build Hafta12/Odev_HesapMakinesi/Odev_HesapMakinesi.csproj
   ```
 
 ### 3. Projeleri Çalıştırma (Run)
@@ -314,6 +320,7 @@ dotnet --version
 * **Hafta 12 (Windows Masaüstü):**
   ```bash
   dotnet run --project Hafta12/Lab_Form
+  dotnet run --project Hafta12/Odev_HesapMakinesi
   ```
 
 ---

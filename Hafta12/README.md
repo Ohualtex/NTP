@@ -38,3 +38,17 @@ Bu haftanın detaylı yönergesi ve görev föyüne aşağıdaki dosyadan ulaşa
   dotnet build Hafta12/Lab_Form/Lab_Form.csproj
   dotnet run --project Hafta12/Lab_Form
   ```
+
+---
+
+### 2. `Odev_HesapMakinesi/` (Gelecek Haftaya Hazırlık Ödevi)
+* **Açıklama:** Föydeki Bölüm 8 şartlarına uygun olarak geliştirilen, dört işlem düğmesine (`Topla`, `Çıkar`, `Çarp`, `Böl`) ve sıfıra bölme kontrolüne sahip Windows Forms hesap makinesi uygulaması.
+* **Dosyalar & İşlevler:**
+  - `Form1.Designer.cs`: `txtSayi1`, `txtSayi2`, `btnTopla`, `btnCikar`, `btnCarp`, `btnBol`, `btnTemizle`, `btnCikis` ve `lblSonuc` yerleşimi.
+  - `Form1.cs`: Ortak `TrySayilariOku` / `IslemCalistir` yardımcıları, `FormatException` koruması, `btnBol_Click` içerisinde `s2 == 0` sıfıra bölme kontrolü ve `DialogResult` çıkış onayı.
+* **Derleme ve Çalıştırma (Windows Masaüstü):**
+  ```bash
+  dotnet build Hafta12/Odev_HesapMakinesi/Odev_HesapMakinesi.csproj
+  dotnet run --project Hafta12/Odev_HesapMakinesi
+  ```
+
