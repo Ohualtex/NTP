@@ -9,7 +9,7 @@ Bu depo, **Nesne Tabanlı Programlama (NTP)** dersi kapsamında gerçekleştiril
 * **Programlama Dili:** C#
 * **Çalışma Zamanı / SDK:** [.NET 10.0 (LTS)](https://dotnet.microsoft.com/)
 * **Geliştirme Ortamı (IDE):** VS Code (C# Dev Kit) / Visual Studio Community 2026
-* **Platform:** Çapraz Platform (macOS, Linux, Windows)
+* **Platform:** Çapraz Platform (Hafta 1–11 Konsol: macOS, Linux, Windows; Hafta 12+ Windows Forms: Windows Masaüstü)
 
 ---
 
@@ -152,6 +152,14 @@ NTP/
         ├── Odev_GunlukMenu.csproj
         ├── GunlukYoneticisi.cs
         └── Program.cs
+└── Hafta12/                      # 12. Hafta: Form Uygulamaları (Windows Forms)
+    ├── README.md                 # Hafta 12 özel dökümantasyonu
+    ├── Hafta12_Ogrenci_Foyu.pdf  # Laboratuvar görev föyü
+    └── Lab_Form/                 # Laboratuvar teslim projesi (Kayıt ve Toplama Formu)
+        ├── Lab_Form.csproj
+        ├── Form1.Designer.cs
+        ├── Form1.cs
+        └── Program.cs
 ```
 
 ---
@@ -171,7 +179,8 @@ NTP/
 | **09** | Kalıtım (`Inheritance`), Sanal/Özet Metotlar (`virtual`/`override`, `abstract`), Arayüzler (`interface`) | [`Hafta09/`](Hafta09/)<br>• `Lab_Sekiller`<br>• `Odev_SekillerCevre` |  Tamamlandı |
 | **10** | İstisnalar (`try`/`catch`/`finally`, Özel `Exception`), Temsilciler (`delegate`/`event`) ve Şablon Tipler (`<T>`) | [`Hafta10/`](Hafta10/)<br>• `Lab_Depo`<br>• `Odev_DepoKisiti` |  Tamamlandı |
 | **11** | Dosya İşlemleri (`System.IO`), Önişlemci (`#define`/`#if`) ve Göstericiler (`unsafe`) | [`Hafta11/`](Hafta11/)<br>• `Lab_Dosya`<br>• `Odev_GunlukMenu` |  Tamamlandı |
-| **12+** | Koleksiyonlar (`List`, `Dictionary`, `Queue`, `Stack`) ve Veri Yapıları | `Hafta12+/` | ⏳ Planlanan |
+| **12** | Windows Forms (`WinForms`): `Label`, `TextBox`, `Button`, `MessageBox` ve `DialogResult` | [`Hafta12/`](Hafta12/)<br>• `Lab_Form` |  Lab Tamamlandı |
+| **13+** | İleri Windows Forms Kontrolleri & Veri Bağlama | `Hafta13+/` | ⏳ Planlanan |
 
 ---
 
@@ -241,6 +250,10 @@ dotnet --version
   dotnet build Hafta11/Lab_Dosya/Lab_Dosya.csproj
   dotnet build Hafta11/Odev_GunlukMenu/Odev_GunlukMenu.csproj
   ```
+* **Hafta 12 (Windows Forms):**
+  ```bash
+  dotnet build Hafta12/Lab_Form/Lab_Form.csproj
+  ```
 
 ### 3. Projeleri Çalıştırma (Run)
 * **Hafta 1:**
@@ -297,6 +310,10 @@ dotnet --version
   ```bash
   dotnet run --project Hafta11/Lab_Dosya
   dotnet run --project Hafta11/Odev_GunlukMenu
+  ```
+* **Hafta 12 (Windows Masaüstü):**
+  ```bash
+  dotnet run --project Hafta12/Lab_Form
   ```
 
 ---
